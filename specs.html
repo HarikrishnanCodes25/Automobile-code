@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="./logo.webp" />
+  <title>Automobile</title>
+  <link rel="stylesheet" href="./specs.css" />
+</head>
+<body>
+
+<div class="topbar">
+    <!-- header section -->
+    <header class="header">
+        <div class="logo">
+            <img src="./logo.webp" alt="STACKLY Logo" />
+            <button onclick="window.location.href='./home 2.html'"><h2>STACKLY</h2></button>
+        </div>
+        <div class="contact">
+            <li class="signin">
+                <img src="./login.webp" alt="">
+                <a href="./signin.html">Sign In Account</a>
+            </li>
+            <li class="sign"><button onclick="window.location.href='./contact.html'">Contact Us → </button></li>
+        </div>
+
+        <!-- hamburger section -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation">☰</button>
+    </header>
+
+    <!-- navlinks section -->
+    <nav class="navBar">
+        <div class="navLinks">
+            <ul class="linkRight">
+                <li class="dropdown">
+                    <a href="./home 2.html">Home ▼</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="./index.html">Home page 1</a></li>
+                    </ul>
+                </li>
+                <li><a href="./story.html">Customer Stories</a></li>
+                <li><a href="./specs.html">Car Specs Library</a></li>
+                <li><a href="./guide.html">Buyers’ Guide</a></li>
+                <li><a href="./subscribe.html">Subscribe / Follow</a></li>
+                <!-- <li><a href="./dashboard.html">DashBoard</a></li> -->
+            </ul>
+        </div>
+    </nav>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<section class="hero-specs">
+  <div class="hero-content">
+    <h1>Explore Car Specifications</h1>
+    <p>
+      Browse detailed technical data for all our car models — performance, dimensions, engine, and more.  
+      Select your make, model, and year below to get started.
+    </p>
+
+    <div class="selector-group">
+      <select id="makeSelect">
+        <option value="">Select Make</option>
+        <option value="ford">Ford</option>
+        <option value="toyota">Toyota</option>
+        <option value="honda">Honda</option>
+        <!-- Add more makes -->
+      </select>
+
+      <select id="modelSelect">
+        <option value="">Select Model</option>
+        <option value="mustang">Mustang</option>
+        <option value="corolla">Corolla</option>
+        <option value="civic">Civic</option>
+        <!-- Add more models -->
+      </select>
+
+      <select id="yearSelect">
+        <option value="">Select Year</option>
+        <option value="2025">2025</option>
+        <option value="2024">2024</option>
+        <option value="2023">2023</option>
+        <!-- Add more years -->
+      </select>
+
+      <button type="button" class="btn-explore" onclick="window.location.href='./404.html'">
+        Show Specs
+      </button>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+<section class="basic-info-section">
+  <h2 class="animate-underline">Basic Information</h2>
+  <div class="info-grid">
+    <div class="info-item">
+      <span class="label">Make:</span>
+      <span class="value">Toyota</span>
+    </div>
+    <div class="info-item">
+      <span class="label">Model:</span>
+      <span class="value">Corolla</span>
+    </div>
+    <div class="info-item">
+      <span class="label">Trim:</span>
+      <span class="value">XSE</span>
+    </div>
+    <div class="info-item">
+      <span class="label">Year:</span>
+      <span class="value">2025</span>
+    </div>
+    <div class="info-item">
+      <span class="label">VIN:</span>
+      <span class="value">JTDBR32E720123456</span>
+    </div>
+  </div>
+
+  <h3>Dimensions</h3>
+  <div class="dimensions-grid">
+    <div class="dim-item">
+      <span class="label">Length:</span>
+      <span class="value">4,630 mm</span>
+    </div>
+    <div class="dim-item">
+      <span class="label">Width:</span>
+      <span class="value">1,780 mm</span>
+    </div>
+    <div class="dim-item">
+      <span class="label">Height:</span>
+      <span class="value">1,435 mm</span>
+    </div>
+    <div class="dim-item">
+      <span class="label">Wheelbase:</span>
+      <span class="value">2,700 mm</span>
+    </div>
+    <div class="dim-item">
+      <span class="label">Ground Clearance:</span>
+      <span class="value">140 mm</span>
+    </div>
+  </div>
+
+  <h3>Weight</h3>
+  <div class="weight-grid">
+    <div class="weight-item">
+      <span class="label">Kerb Weight:</span>
+      <span class="value">1,350 kg</span>
+    </div>
+    <div class="weight-item">
+      <span class="label">Gross Vehicle Weight (GVW):</span>
+      <span class="value">1,800 kg</span>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+<section class="powertrain-section">
+  <h2>Engine & Performance Specs</h2>
+
+  <div class="spec-grid">
+    <!-- Engine Type / Displacement / Cylinders -->
+    <div class="spec-item">
+      <span class="label">Engine Type:</span>
+      <span class="value">Hybrid (Petrol + Electric)</span>
+    </div>
+    <div class="spec-item">
+      <span class="label">Displacement:</span>
+      <span class="value">2.0 L (2000 cc)</span>
+    </div>
+    <div class="spec-item">
+      <span class="label">Cylinders:</span>
+      <span class="value">4 (Inline)</span>
+    </div>
+
+    <!-- Power / Torque -->
+    <div class="spec-item">
+      <span class="label">Power:</span>
+      <span class="value">220 hp @ 6000 rpm</span>
+    </div>
+    <div class="spec-item">
+      <span class="label">Torque:</span>
+      <span class="value">350 Nm @ 4500 rpm</span>
+    </div>
+
+    <!-- Transmission -->
+    <div class="spec-item">
+      <span class="label">Transmission:</span>
+      <span class="value">Automatic, 8-speed</span>
+    </div>
+
+    <!-- Drivetrain -->
+    <div class="spec-item">
+      <span class="label">Drivetrain:</span>
+      <span class="value">AWD (All-Wheel Drive)</span>
+    </div>
+
+    <!-- Fuel Efficiency / Emissions -->
+    <div class="spec-item">
+      <span class="label">Fuel Efficiency:</span>
+      <span class="value">6.5 L/100 km (Combined)</span>
+    </div>
+    <div class="spec-item">
+      <span class="label">CO₂ Emissions:</span>
+      <span class="value">150 g/km</span>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+<section class="perf-metrics-section">
+  <h2>Performance Metrics</h2>
+
+  <div class="perf-grid">
+    <div class="perf-item">
+      <span class="label">0-100 km/h:</span>
+      <span class="value">6.5 s</span>
+    </div>
+    <div class="perf-item">
+      <span class="label">Top Speed:</span>
+      <span class="value">240 km/h</span>
+    </div>
+    <div class="perf-item">
+      <span class="label">Fuel Economy (City):</span>
+      <span class="value">8.0 L/100 km</span>
+    </div>
+    <div class="perf-item">
+      <span class="label">Fuel Economy (Highway):</span>
+      <span class="value">6.0 L/100 km</span>
+    </div>
+    <div class="perf-item">
+      <span class="label">Emission Standard:</span>
+      <span class="value">EU6 / Euro 6</span>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+<section class="chassis-section">
+  <h2>Chassis, Suspension & Brakes</h2>
+
+  <div class="chassis-grid">
+    <!-- Suspension -->
+    <div class="spec-item">
+      <span class="label">Front Suspension:</span>
+      <span class="value">Independent Double-Wishbone</span>
+    </div>
+    <div class="spec-item">
+      <span class="label">Rear Suspension:</span>
+      <span class="value">Multi-Link Coil Spring</span>
+    </div>
+
+    <!-- Brakes -->
+    <div class="spec-item">
+      <span class="label">Brake Type (Front):</span>
+      <span class="value">Ventilated Disc</span>
+    </div>
+    <div class="spec-item">
+      <span class="label">Brake Type (Rear):</span>
+      <span class="value">Solid Disc</span>
+    </div>
+
+    <!-- Steering / Turning Circle -->
+    <div class="spec-item">
+      <span class="label">Steering Turning Radius:</span>
+      <span class="value">5.6 m</span>
+    </div>
+
+    <!-- Wheels / Tires -->
+    <div class="spec-item">
+      <span class="label">Wheel Size:</span>
+      <span class="value">18″ × 8.5J Alloy</span>
+    </div>
+    <div class="spec-item">
+      <span class="label">Tire Dimensions:</span>
+      <span class="value">235/45 R18</span>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="warranty-section">
+  <h2>Warranty & Maintenance</h2>
+
+  <div class="warranty-grid">
+    <div class="warranty-item">
+      <span class="label">Warranty Coverage:</span>
+      <span class="value">3 years / 100,000 km (Bumper-to-Bumper) + 5 years / 160,000 km (Powertrain)</span>
+    </div>
+    <div class="warranty-item">
+      <span class="label">Service Interval:</span>
+      <span class="value">Every 12 months or 15,000 km, whichever comes first</span>
+    </div>
+    <div class="warranty-item">
+      <span class="label">Service Requirements:</span>
+      <span class="value">Oil & filter change, fluid checks, scheduled inspections ([source](https://cuvrd.com/blog/post/car-warranty-service-requirements-what-you-need-to-know-to-stay-covered))</span>
+    </div>
+    <div class="warranty-item">
+      <span class="label">Recommended Service Parts:</span>
+      <span class="value">Brake pads, filters (air / oil), belts, hoses, wiper blades, consumables like engine oil & coolant (as per manufacturer schedule)</span>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<footer class="auto-footer">
+
+  <div class="logo">
+      <img src="./logo.webp" alt="STACKLY Logo" />
+      <button onclick="window.location.href='./index.html'"><h2>STACKLY</h2></button>
+  </div>
+
+  <div class="footer-content">
+    <div class="footer-col about">
+      <h4>About AutoDrive</h4>
+      <p>AutoDrive provides high-performance automotive reviews, maintenance tips, and the latest car news for enthusiasts and everyday drivers.</p>
+    </div>
+
+    <div class="footer-col services">
+      <h4>Our Services</h4>
+      <ul>
+        <li><a href="./404.html">New Cars</a></li>
+        <li><a href="./404.html">Certified Pre-Owned</a></li>
+        <li><a href="./404.html">Servicing & Repair</a></li>
+        <li><a href="./404.html">Parts & Accessories</a></li>
+        <li><a href="./404.html">Financing</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col resources">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="./404.html">Blog</a></li>
+        <li><a href="./404.html">Buying Guide</a></li>
+        <li><a href="./404.html">Maintenance Tips</a></li>
+        <li><a href="./404.html">Warranty</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col contact">
+      <h4>Contact Us</h4>
+      <p>Email: support@autodrive.com</p>
+      <p>Phone: +1-234-567-890</p>
+      <p>Address: 789 Auto Blvd, Motor City, USA</p>
+      <div class="social-links">
+        <a href="./404.html"> 
+            <img src="./facebook (1).webp" alt="facebook" width="40px">
+        </a>
+        <a href="./404.html">
+            <img src="./instagram (1).webp" alt="instagram" width="40px">
+        </a>
+        <a href="./404.html">
+            <img src="./twitter (1).webp" alt="twitter" width="40px">
+        </a>
+        <a href="./404.html">
+            <img src="./linkedin (1).webp" alt="linkedin" width="40px">
+        </a>
+      </div>
+    </div>
+    
+  </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 AutoDrive Motors. All Rights Reserved.</p>
+    </div>
+
+  <!-- </div>   -->
+</footer>
+
+
+
+
+
+
+  
+
+    <script src="./specs.js"></script>
+</body>
+</html>

@@ -1,0 +1,891 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  /* color: rgb(152, 9, 9); */
+  /* color: #f0a500; */
+    overflow-x: hidden;
+  width: 100%;
+}
+/* Make sure images / media are not overflowing */
+img, video, iframe {
+  max-width: 100%;
+  height: auto;
+}
+
+
+/*=== topbar ===*/
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;  
+  width: 100%;
+}
+
+
+/*... header ...*/
+/*=== topbar header's logo ===*/
+.header {
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+  padding: 12px 200px 15px 70px;
+  background-color: #f0a500;
+}
+.header .logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.header .logo img {
+  height: 40px;
+  width: auto;
+}
+.header .logo button{
+  border: none;
+}
+.header .logo h2 {
+  margin: 0;
+  font-size: 1.8rem;
+  color:rgb(152, 9, 9);
+  background:#f0a500 ;
+}
+/*== topbar contact's contact ==*/
+.header .contact {
+  display: flex;
+  align-items: center;
+  gap:25px; /* space between items */
+  list-style: none; /* if you are using li directly, remove bullets */
+  margin: 0;
+  padding: 0;
+}
+.header .contact li a {
+  text-decoration: none;
+  padding: 6px 12px;
+}
+.header .contact .signin{
+    display: flex;
+    flex-direction: row;
+    gap:5px;
+    width: 150px;
+}
+.header .contact .signin img{
+    margin-top: 15px;
+    width: 30px;
+    height: 30px;
+}
+.header .contact .signin a{
+    color: rgb(152, 9, 9);
+    font-weight: bold;
+}
+.header .contact li a:hover {
+    color: black;
+}
+/* "Contact Us" button */
+.header .contact li.sign button {
+  background:rgb(152, 9, 9);
+  color:#f0a500;
+  border: none;
+  padding: 8px 16px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.header .contact li.sign button:hover {
+  transform: scale(1.2);
+}
+
+
+/* Hamburger button styling */
+.hamburger {
+  display: none;
+  font-size:2.5rem;
+  color:rgb(152, 9, 9);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  transition: color 0.3s;
+}
+
+/* ... header's media query ... */
+@media (max-width:768px) {
+    html, body {
+        overflow-x: hidden;
+    }
+    .header .logo{
+        display: flex;
+        flex-direction: column;
+        margin-left:-10px;
+    }
+    .header .logo h2{
+        font-size: 1.5rem;
+    }
+    .header .contact {
+        flex-direction: column;
+        gap: 20px;
+        margin-left: 40px;
+    }
+    .header .contact .signin img{
+        margin-top: 10px;
+    }
+    .header .contact li a,
+    .header .contact li.sign button {
+        font-size: 0.8rem;
+    }
+    .header .contact li.sign button {
+        padding: 6px 12px;
+        margin-left: -42px;
+    }
+    /* Optional: adjust any padding / margin that might push things out */
+    .header {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    .navBar .navLinks {
+        padding-left: 0;  /* instead of 220px */
+    }
+    .hamburger{
+        display: block;
+        margin-left:-12px;
+    }
+}
+
+
+
+/*=== navbar ===*/
+.navBar {
+  display: block;
+  background-color:rgb(152, 9, 9) ;
+  /* background-color: orangered; */
+  height: 80px;
+  border-top: 1px solid white;
+  padding: 10px;
+}
+.navBar .navLinks {
+  margin: 0 auto;
+  padding-left: 220px;
+}
+.navBar .linkRight {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0.5rem 1.5rem;
+  gap: 1.5rem;
+}
+
+/*=== topbar navbar's Dropdown menu ===*/
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+  min-width: 180px;
+  padding: 0.5rem 0;
+  list-style: none;
+}
+.dropdown:hover .dropdown-menu {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(-5);
+}
+.dropdown-menu li a {
+  display: block;
+  color:black;
+  margin-top:-22px;
+  font-size:1rem;
+}
+
+.linkRight li {
+  position: relative;
+}
+.linkRight li a {
+  text-decoration: none;
+  font-size: 1.03rem;
+  color: white;
+  font-weight: bold;
+  padding: 0.5rem 0.75rem;
+  transition: background 0.3s, color 0.3s;
+}
+.linkRight li a:hover {
+  /* color:#555; */
+  color: #f0a500;
+}
+.linkRight li.sign button {
+  background: red;
+  padding: 1rem 1.2rem;
+  font-size: 0.9rem;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s;
+  font-weight: bold;
+  box-sizing: border-box;
+    /* Pulse animation */
+  animation: pulse-btn 2s ease-in-out infinite;
+}
+/* @keyframes for pulse */
+@keyframes pulse-btn {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+
+/* Mobile / small-screen styles */
+@media (max-width:768px) {
+  .header{
+    height: 150px;
+  }
+  .navBar {
+    display: none;
+    width: 100%;
+  }
+  .navBar.active {
+    display: block;
+    background:rgb(152, 9, 9);
+    height: 60vh;
+  }
+  .navBar .navLinks {
+    padding: 1rem;
+  }
+  .navBar .linkRight {
+    flex-direction: column;
+    gap: 0;
+  }
+  .linkRight li {
+    width: 100%;
+    margin: 0;
+    padding: 0.5rem 0;
+  }
+  .linkRight li a {
+    display: block;
+    width: 100%;
+    color: #f0a500;
+    padding: 0.75rem 1rem;
+    background: transparent;
+  }
+  
+  /* Allow scrolling if list is long */
+  .navBar.active .linkRight {
+    overflow-y: auto;
+    max-height: 80vh;
+    padding-bottom: 100px; /* space for button visibility */
+  }
+
+  .dropdown-menu {
+    position: static;
+    transform: none;
+    opacity: 1;
+    visibility: visible;
+    box-shadow: none;
+    background: transparent;
+  }
+  .dropdown-menu li a {
+    color:white;
+    padding-left: 2rem;
+  }
+
+}
+
+
+
+
+
+
+
+
+/* ===== Buy / Find Car Hero Section ===== */
+.buy-hero {
+  position: relative;
+  width: 100%;
+  height: 70vh;
+  min-height: 400px;
+  background-color:  rgb(247, 247, 247);
+  /* background: url('https://via.placeholder.com/1600x900.png?text=Car+Dealership+Background') center/cover no-repeat; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+/* .buy-hero__overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+} */
+
+.buy-hero__content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 0 2rem;
+  max-width: 800px;
+  opacity: 0;
+  animation: fade-in-up 1s ease-out forwards;
+}
+
+.buy-hero__title {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: orangered;
+}
+
+.buy-hero__subtitle {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  line-height: 1.5;
+  color:#555;
+}
+
+.buy-hero__buttons .btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  margin: 0 0.5rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-primary {
+  background-color: orangered;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color:black;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color:black;
+  border: 2px solid black;
+}
+
+.btn-secondary:hover {
+  background-color:black;
+  color: white;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .buy-hero__title {
+    font-size: 2.25rem;
+  }
+  .buy-hero__subtitle {
+    font-size: 1.1rem;
+  }
+  .buy-hero__buttons .btn {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===== Why Buy From Us Section ===== */
+.why-buy-us {
+  padding: 4rem 2rem;
+  background-color: orangered;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.why-buy-us .container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.why-buy-us h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2.5rem;
+  color: white;
+}
+
+/* Feature Grid */
+.why-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.feature {
+  /* background: #fff; */
+  padding: 2rem;
+  border-radius: 8px;
+  /* box-shadow: 0 4px 12px rgba(0,0,0,0.1); */
+  text-align: center;
+}
+
+.feature .icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #2563eb;
+}
+
+.feature h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.75rem;
+  color: white;
+  text-decoration: underline;
+
+  /* Add pulse animation */
+  animation: pulseGlow 1.8s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.feature p {
+  font-size: 1rem;
+  color: white;
+  line-height: 1.5;
+}
+
+/* Trust Signals */
+.trust-signals {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.signal {
+  /* background: #fff; */
+  padding: 1.5rem;
+  border-radius: 8px;
+  /* box-shadow: 0 4px 12px rgba(0,0,0,0.08); */
+  flex: 1 1 200px;
+  text-align: center;
+}
+
+.signal .icon {
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+  color: #10b981;
+}
+
+.signal h4 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: white;
+  text-decoration: underline;
+
+  /* Add pulse animation */
+  animation: pulseGlow 1.8s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes pulseGlow {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 0.85;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.signal p {
+  font-size: 0.95rem;
+  color: white;
+  line-height: 1.4;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .why-buy-us h2 {
+    font-size: 2rem;
+  }
+
+  .feature p,
+  .signal p {
+    font-size: 0.95rem;
+  }
+
+  .feature h3,
+  .signal h4 {
+    font-size: 1.1rem;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===== Buying Process / How to Buy ===== */
+.buy-process {
+  padding: 4rem 2rem;
+  background-color: #f9f9f9;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.buy-process .container {
+  /* max-width: 900px; */
+  margin: 0 auto;
+  text-align: center;
+}
+
+.buy-process h2 {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color: orangered;
+}
+
+.process-steps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+}
+.buy-process .container .process-steps .step:nth-child(1),
+.buy-process .container .process-steps .step:nth-child(3){
+  background-color: rgb(32, 31, 31);
+}
+/* .buy-process .container .process-steps .step:nth-child(1) h3,
+.buy-process .container .process-steps .step:nth-child(1) p{
+  color: white;
+} */
+
+
+.buy-process .container .process-steps .step:nth-child(2),
+.buy-process .container .process-steps .step:nth-child(4){
+  background-color: orangered;
+}
+
+
+.step {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  flex: 1 1 200px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.step:hover {
+  transform: translateY(-5px);
+}
+
+.icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.content h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: white;
+}
+
+.content p {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .process-steps {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .buy-process h2 {
+    font-size: 2rem;
+  }
+
+  .step {
+    padding: 1.5rem;
+  }
+
+  .content h3 {
+    font-size: 1.2rem;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Base reset for footer */
+.auto-footer {
+  position: relative;
+  background:rgb(152, 9, 9);
+  /* background: orangered; */
+  color: #eee;
+  padding-top: 30px; 
+  font-family: sans-serif;
+  overflow: hidden;
+}
+
+.auto-footer .logo{
+  display: flex;
+  flex-direction: row;
+  margin-left: 550px;
+  margin-bottom: 30px;
+}
+.auto-footer .logo button{
+  border: none;
+  background-color: rgb(152, 9, 9);
+}
+.auto-footer .logo button h2{
+  font-size: 2.5rem;
+  color: white;
+}
+
+/* Footer content */
+.footer-content {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 20px;
+  max-width: 1500px;
+  margin: auto;
+}
+
+
+.footer-col {
+  flex: 1 1 200px;
+  margin: 10px;
+}
+.footer-col h4 {
+  margin-bottom: 10px;
+  color: #f0a500;
+  /* color: #555; */
+  text-shadow: 2px 2px 2px;
+  font-size: 1.5rem;
+
+  /* Pulse animation */
+  animation: pulse 2s infinite ease-in-out;
+  transform-origin: center center;
+}
+/* Define the pulse keyframes */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+
+.footer-content .services{
+    padding-left: 100px;
+}
+
+
+.footer-col p,
+.footer-col ul {
+  font-size: 14px;
+  line-height: 1.6;
+}
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-col ul li {
+  margin-bottom: 8px;
+}
+.footer-col ul li a {
+  color: #ddd;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.footer-col ul li a:hover {
+  color: #f0a500;
+  text-decoration: underline;
+}
+
+
+.social-links {
+    margin-top: 30px;
+}
+.social-links a {
+  display: inline-block;
+  transition: transform 0.3s, color 0.3s;
+  margin: 0 10px;
+  color: #ddd;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+/* Social-links hover animation */
+.social-links a {
+  display: inline-block;
+  transition: transform 0.3s, color 0.3s;
+  /* Animation */
+  animation: pulse 2s infinite ease-in-out;
+  display: inline-block; /* ensures transform works correctly */
+  will-change: transform, opacity; /* helps performance */
+}
+/* Pulse keyframes */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes content-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* Footer bottom */
+.footer-bottom {
+  padding: 15px 100px;
+  margin-left: 550px;
+  margin-bottom: 20px;
+}
+.footer-bottom p {
+  margin: 0;
+  font-size: 13px;
+}
+
+
+
+
+/* Responsive for small screens (<= 450px) */
+@media (max-width:768px) {
+  .auto-footer .logo {
+    /* For smaller screens, you probably don't want huge left margin */
+    margin-left: 0;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px; /* adjust as needed */
+  }
+
+  .auto-footer .logo button {
+    width: 100%; /* make button full width or adjust */
+    padding: 10px; /* optional padding */
+    /* you can change background, border or other styles if needed */
+  }
+
+  .auto-footer .logo button h2 {
+    font-size: 1.8rem; /* smaller font for smaller screen */
+    text-align: center;
+  }
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+  }
+  .footer-col {
+    margin: 5px 0;
+    text-align: center;
+  }
+  .footer-content .services{
+    padding-left: 2px;
+    /* margin-bottom: 30px; */
+    /* padding-top: -40px; */
+    padding-bottom: 40px;
+  }
+  .footer-col p, .footer-col ul li a {
+    font-size: 12px;
+  }
+  .footer-bottom {
+    margin-left: 2px;
+  }
+  .social-links{
+    margin-left:-1px;
+  }
+  .social-links img{
+    /* width: 25px; */
+    margin-top: 25px;
+    margin-bottom: 15px;
+  }
+}

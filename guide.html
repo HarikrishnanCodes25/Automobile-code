@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="./logo.webp" />
+  <title>Automobile</title>
+  <link rel="stylesheet" href="./guide.css" />
+</head>
+<body>
+
+<div class="topbar">
+    <!-- header section -->
+    <header class="header">
+        <div class="logo">
+            <img src="./logo.webp" alt="STACKLY Logo" />
+            <button onclick="window.location.href='./home 2.html'"><h2>STACKLY</h2></button>
+        </div>
+        <div class="contact">
+            <li class="signin">
+                <img src="./login.webp" alt="">
+                <a href="./signin.html">Sign In Account</a>
+            </li>
+            <li class="sign"><button onclick="window.location.href='./contact.html'">Contact Us → </button></li>
+        </div>
+
+        <!-- hamburger section -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation">☰</button>
+    </header>
+
+    <!-- navlinks section -->
+    <nav class="navBar">
+        <div class="navLinks">
+            <ul class="linkRight">
+                <li class="dropdown">
+                    <a href="./home 2.html">Home ▼</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="./index.html">Home page 1</a></li>
+                    </ul>
+                </li>
+                <li><a href="./story.html">Customer Stories</a></li>
+                <li><a href="./specs.html">Car Specs Library</a></li>
+                <li><a href="./guide.html">Buyers’ Guide</a></li>
+                <li><a href="./subscribe.html">Subscribe / Follow</a></li>
+                <!-- <li><a href="./dashboard.html">DashBoard</a></li> -->
+            </ul>
+        </div>
+    </nav>
+</div>
+
+
+
+
+
+
+
+
+<section class="hero-buyers-guide">
+  <div class="hero-content">
+    <h1>Welcome to the Buyer’s Guide</h1>
+    <p>
+      Discover the right car for you — explore models, compare specifications, and understand real-world costs.
+    </p>
+    <a href="./404.html" class="cta-btn">Start Exploring</a>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+<section class="tco-section">
+  <h2>Budget & Total Cost of Ownership</h2>
+
+  <div class="tco-container">
+    <div class="tco-box upfront">
+      <h3>Upfront Cost</h3>
+      <p> <span><strong>Purchase Price:</strong></span>  ₹ 1,200,000</p>
+      <p>  <span><strong>Registration & Taxes:</strong></span>  ₹ 120,000</p>
+      <p> <span><strong>Loan Down Payment (if any):</strong></span>  ₹ 240,000</p>
+    </div>
+
+    <div class="tco-box monthly">
+      <h3>Estimated Monthly Cost</h3>
+      <ul>
+        <li><span><strong>Fuel:</strong></span> ₹ 6,000 / month</li>
+        <li><span><strong>Insurance:</strong></span> ₹ 1,200 / month</li>
+        <li><span><strong>Maintenance & Repairs:</strong></span> ₹ 1,500 / month</li>
+        <li><span><strong>Loan EMI (Interest):</strong></span> ₹ 20,000 / month</li>
+      </ul>
+    </div>
+
+    <div class="tco-box total-5yr">
+      <h3>5-Year Total Cost</h3>
+      <p><span><strong>Fuel + Operating:</strong></span> ₹ 360,000</p>
+      <p><span><strong>Depreciation:</strong></span> ₹ 600,000</p>
+      <p><span><strong>Insurance + Maintenance:</strong></span> ₹ 120,000</p>
+      <p><span><strong><em>Total (5 years):</em></strong></span> ₹ 1,080,000</p>
+    </div>
+  </div>
+
+  <div class="tco-advice">
+    <h3>Budgeting Advice</h3>
+    <p>
+      Consider how much loan interest adds up over time — paying cash may save you on interest, 
+      but financing helps with cash flow. Also, keep a buffer (10-15%) for unexpected maintenance or repairs.
+    </p>
+    <p>
+      Use a TCO calculator (like from Kelley Blue Book or Edmunds) to estimate real 5-year costs — they include depreciation, fuel, insurance, maintenance, and more. :contentReference[oaicite:3]{index=3}
+    </p>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+<section class="decision-section">
+  <h2>New vs Used Car: What’s the Right Choice?</h2>
+
+  <div class="decision-content">
+    <div class="decision-block pros-cons">
+      <h3>Pros &amp; Cons</h3>
+      <ul>
+        <li><strong>New Cars:</strong> Latest features, full warranty, but high depreciation & insurance.</li>
+        <li><strong>Used Cars:</strong> Lower upfront cost and slower depreciation, but more uncertainty.</li>
+        <li><strong>Certified Pre-Owned (CPO):</strong> Comes with inspection, reconditioning, and often extended warranty. </li>
+      </ul>
+    </div>
+
+    <div class="decision-block where-to-buy">
+      <h3>Where to Buy Used</h3>
+      <ul>
+        <li><strong>Dealerships / CPO programs:</strong> Provide inspections, warranties, and peace of mind. </li>
+        <li><strong>Private Sellers:</strong> Often cheaper, but riskier — no guarantee, so verify history. </li>
+      </ul>
+    </div>
+
+    <div class="decision-block risks">
+      <h3>Risks to Watch For in Used Cars</h3>
+      <ul>
+        <li>Hidden accident damage or structural issues, which may be concealed under repairs. </li>
+        <li>Odometer fraud / mileage rollback — dishonest sellers may tamper with mileage. </li>
+        <li>“Cut-and-shut” cars: two vehicles welded together can be extremely unsafe. </li>
+        <li>Forged or altered documents: titles, registration, maintenance records may be fake. </li>
+      </ul>
+    </div>
+
+    <div class="decision-block inspection">
+      <h3>Importance of Pre-Purchase Inspection</h3>
+      <p>
+        Getting a trusted, independent mechanic to perform a thorough inspection (PPI/PDI) is vital.
+        It can reveal hidden engine issues, frame damage, rust, electrical problems — things test drives alone may not show.   
+      </p>
+      <p>
+        Without inspection, you risk serious financial and safety problems.   
+      </p>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+<section class="inspection-section">
+  <h2>Inspection Checklist & Test Drive</h2>
+
+  <div class="inspection-content">
+    <div class="inspection-block">
+      <h3>Inspection Checklist</h3>
+      <ul class="checklist">
+        <li><span><strong>Exterior:</strong></span>  Dents, scratches, rust, panel gaps, paint condition. :contentReference[oaicite:1]{index=1}</li>
+        <li><span><strong>Lights & Glass:</strong></span> Headlights, tail lights, indicators, windows for cracks. :contentReference[oaicite:2]{index=2}</li>
+        <li><span><strong>Tires:</strong></span> Tread depth, even wear, tire pressure. :contentReference[oaicite:3]{index=3}</li>
+        <li><span><strong>Interior:</strong></span> Seats (tears, stains), controls (AC, infotainment), dashboard lights. :contentReference[oaicite:4]{index=4}</li>
+        <!-- <li><strong>Fluids:</strong> Engine oil, coolant, brake fluid, washer fluid levels. :contentReference[oaicite:5]{index=5}</li>
+        <li><strong>Belts & Hoses:</strong> Cracks, wear, tightness. :contentReference[oaicite:6]{index=6}</li> -->
+        <!-- <li><strong>Battery:</strong> Terminals, corrosion, secure mounting. :contentReference[oaicite:7]{index=7}</li>
+        <li><strong>Undercarriage / Chassis:</strong> Rust, leaks, suspension components. :contentReference[oaicite:8]{index=8}</li>
+        <li><strong>VIN / Documents:</strong> Verify VIN, check service history, accident reports. :contentReference[oaicite:9]{index=9}</li> -->
+      </ul>
+    </div>
+
+    <div class="inspection-block">
+      <h3>Test Drive Tips</h3>
+      <ul class="testdrive">
+        <li>Check acceleration: car should accelerate smoothly without hesitation. :contentReference[oaicite:10]{index=10}</li>
+        <li>Braking: brakes should feel firm, with no pulsation or unusual noise. :contentReference[oaicite:11]{index=11}</li>
+        <li>Steering & Handling: responsive steering, car should track straight. :contentReference[oaicite:12]{index=12}</li>
+        <li>Suspension: listen for knocking or creaking over bumps. :contentReference[oaicite:13]{index=13}</li>
+        <!-- <li>Transmission: smooth gear shifts, no slipping or jerking. :contentReference[oaicite:14]{index=14}</li>
+        <li>Engine Sound: no rattling or knocking, idles smoothly. :contentReference[oaicite:15]{index=15}</li>
+      </ul> -->
+    </div>
+
+    <div class="inspection-block">
+      <h3>History & Records</h3>
+      <ul class="history-check">
+        <li>Run a VIN check / history report for accident or title issues. :contentReference[oaicite:16]{index=16}</li>
+        <li>Ask for full maintenance / service records to verify regular upkeep. :contentReference[oaicite:17]{index=17}</li>
+        <li>Check for any signs of frame damage or previous major repairs. :contentReference[oaicite:18]{index=18}</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<footer class="auto-footer">
+
+  <div class="logo">
+      <img src="./logo.webp" alt="STACKLY Logo" />
+      <button onclick="window.location.href='./index.html'"><h2>STACKLY</h2></button>
+  </div>
+
+  <div class="footer-content">
+    <div class="footer-col about">
+      <h4>About AutoDrive</h4>
+      <p>AutoDrive provides high-performance automotive reviews, maintenance tips, and the latest car news for enthusiasts and everyday drivers.</p>
+    </div>
+
+    <div class="footer-col services">
+      <h4>Our Services</h4>
+      <ul>
+        <li><a href="./404.html">New Cars</a></li>
+        <li><a href="./404.html">Certified Pre-Owned</a></li>
+        <li><a href="./404.html">Servicing & Repair</a></li>
+        <li><a href="./404.html">Parts & Accessories</a></li>
+        <li><a href="./404.html">Financing</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col resources">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="./404.html">Blog</a></li>
+        <li><a href="./404.html">Buying Guide</a></li>
+        <li><a href="./404.html">Maintenance Tips</a></li>
+        <li><a href="./404.html">Warranty</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col contact">
+      <h4>Contact Us</h4>
+      <p>Email: support@autodrive.com</p>
+      <p>Phone: +1-234-567-890</p>
+      <p>Address: 789 Auto Blvd, Motor City, USA</p>
+      <div class="social-links">
+        <a href="./404.html"> 
+            <img src="./facebook (1).webp" alt="facebook" width="40px">
+        </a>
+        <a href="./404.html">
+            <img src="./instagram (1).webp" alt="instagram" width="40px">
+        </a>
+        <a href="./404.html">
+            <img src="./twitter (1).webp" alt="twitter" width="40px">
+        </a>
+        <a href="./404.html">
+            <img src="./linkedin (1).webp" alt="linkedin" width="40px">
+        </a>
+      </div>
+    </div>
+    
+  </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 AutoDrive Motors. All Rights Reserved.</p>
+    </div>
+
+  <!-- </div>   -->
+</footer>
+
+
+
+
+
+
+
+  
+
+    <script src="./guide.js"></script>
+</body>
+</html>

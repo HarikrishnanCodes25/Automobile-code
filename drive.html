@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="./logo.webp" />
+  <title>Automobile</title>
+  <link rel="stylesheet" href="./drive.css" />
+</head>
+<body>
+
+<div class="topbar">
+    <!-- header section -->
+    <header class="header">
+        <div class="logo">
+            <img src="./logo.webp" alt="STACKLY Logo" />
+            <button onclick="window.location.href='./index.html'"><h2>STACKLY</h2></button>
+        </div>
+        <div class="contact">
+            <li class="signin">
+                <img src="./login.webp" alt="">
+                <a href="./signin.html">Sign In Account</a>
+            </li>
+            <li class="sign"><button onclick="window.location.href='./contact.html'">Contact Us → </button></li>
+        </div>
+
+        <!-- hamburger section -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation">☰</button>
+    </header>
+
+    <!-- navlinks section -->
+    <nav class="navBar">
+        <div class="navLinks">
+            <ul class="linkRight">
+                <li class="dropdown">
+                    <a href="./index.html">Home ▼</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="./home 2.html">Home page 2</a></li>
+                    </ul>
+                </li>
+                <li><a href="./feature.html">Featured Models</a></li>
+                <li><a href="./finance.html">Financing Options</a></li>
+                <li><a href="./drive.html">Book a Test Drive</a></li>
+                <li><a href="./buy.html">Buying Guides</a></li>
+                <li><a href="./dashboard.html">DashBoard</a></li>
+            </ul>
+        </div>
+    </nav>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<section class="td-hero" aria-labelledby="td-hero-title">
+  <div class="td-inner">
+    <div class="td-copy">
+      <h1 id="td-hero-title">Book Your Test Drive</h1>
+      <p class="td-sub">
+        Feel the power, comfort and tech of our latest models. Pick a car, choose a slot, and get behind the wheel.
+      </p>
+
+      <div class="td-cta" role="group" aria-label="Primary actions">
+        <a class="btn-primary" href="./404.html">Book a Test Drive</a>
+        <a class="btn-outline" href="./404.html">View Models</a>
+      </div>
+
+      <ul class="td-features" aria-hidden="false">
+        <li><span>Free 30-minute drive</span></li>
+        <li><span>Flexible time slots</span></li>
+        <li><span>On-site advisor</span></li>
+      </ul>
+    </div>
+
+    <div class="td-media" aria-hidden="true">
+      <div class="car-card">
+        <!-- Replace with your actual image path or use an <svg> -->
+        <img src="./test drive.webp" alt="Featured car model" />
+        <div class="badge">Popular</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+<section class="testdrive-models">
+  <div class="container">
+    <h2>Available Models for Test Drive</h2>
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="sedan">Sedan</button>
+      <button class="filter-btn" data-filter="suv">SUV</button>
+      <button class="filter-btn" data-filter="electric">Electric</button>
+    </div>
+
+    <div class="models-grid">
+      <div class="model-item sedan" data-make="BrandA">
+        <img src="./img 5.webp" alt="Model Sedan A" />
+        <h3>Model Sedan A</h3>
+        <button class="btn-book">Book</button>
+      </div>
+      <div class="model-item suv" data-make="BrandB">
+        <img src="./img 3.webp" alt="Model SUV B" />
+        <h3>Model SUV B</h3>
+        <button class="btn-book">Book</button>
+      </div>
+      <div class="model-item electric sedan" data-make="BrandC">
+        <img src="./img 10.webp" alt="Model Electric C" />
+        <h3>Model Electric C</h3>
+        <button class="btn-book">Book</button>
+      </div>
+      <div class="model-item suv electric" data-make="BrandA">
+        <img src="img 4.webp" alt="Model SUV Electric D" />
+        <h3>Model SUV Electric D</h3>
+        <button class="btn-book">Book</button>
+      </div>
+      <!-- Add more model-item divs as needed -->
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="how-testdrive-works">
+  <div class="container">
+    <h2>How the Test Drive Works</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-icon">🚗</div>
+        <div class="step-number">1</div>
+        <div class="step-content">
+          <h3>Choose a Model</h3>
+          <p>Select the car model you want to test drive from our available lineup.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-icon">📅</div>
+        <div class="step-number">2</div>
+        <div class="step-content">
+          <h3>Pick a Date & Time</h3>
+          <p>Use our scheduler to choose a convenient slot for your test drive.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-icon">✅</div>
+        <div class="step-number">3</div>
+        <div class="step-content">
+          <h3>Confirm the Appointment</h3>
+          <p>We will confirm your booking and send you a reminder before the drive.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-icon">🏁</div>
+        <div class="step-number">4</div>
+        <div class="step-content">
+          <h3>Drive & Experience</h3>
+          <p>Take the wheel, experience the car, and feel the performance firsthand.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="booking-form-section">
+  <div class="container">
+    <h2>Book a Test Drive</h2>
+    <form id="bookingForm" class="booking-form" action="#" method="POST" novalidate>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Your Name" required />
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="+1 234 567 890" required />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="model">Preferred Model</label>
+          <select id="model" name="model" required>
+            <option value="" disabled selected>Select a model</option>
+            <option value="Model X">Model X</option>
+            <option value="Model Y">Model Y</option>
+            <option value="Model Z">Model Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="date">Preferred Date</label>
+          <input type="date" id="date" name="date" required />
+        </div>
+        <div class="form-group">
+          <label for="time">Preferred Time</label>
+          <input type="time" id="time" name="time" required />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="branch">Preferred Branch / Location</label>
+        <select id="branch" name="branch" required>
+          <option value="" disabled selected>Select branch</option>
+          <option value="Downtown">Downtown</option>
+          <option value="Uptown">Uptown</option>
+          <option value="Suburban">Suburban</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="notes">Additional Notes</label>
+        <textarea id="notes" name="notes" placeholder="E.g., I'd like to test drive on the highway..." rows="4"></textarea>
+      </div>
+
+      <button type="submit" class="btn-submit">Book Test Drive</button>
+    </form>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<footer class="auto-footer">
+
+  <div class="logo">
+      <img src="./logo.webp" alt="STACKLY Logo" />
+      <button onclick="window.location.href='./index.html'"><h2>STACKLY</h2></button>
+  </div>
+
+  <div class="footer-content">
+    <div class="footer-col about">
+      <h4>About AutoDrive</h4>
+      <p>AutoDrive provides high-performance automotive reviews, maintenance tips, and the latest car news for enthusiasts and everyday drivers.</p>
+    </div>
+
+    <div class="footer-col services">
+      <h4>Our Services</h4>
+      <ul>
+        <li><a href="./404.html">New Cars</a></li>
+        <li><a href="./404.html">Certified Pre-Owned</a></li>
+        <li><a href="./404.html">Servicing & Repair</a></li>
+        <li><a href="./404.html">Parts & Accessories</a></li>
+        <li><a href="./404.html">Financing</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col resources">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="./404.html">Blog</a></li>
+        <li><a href="./404.html">Buying Guide</a></li>
+        <li><a href="./404.html">Maintenance Tips</a></li>
+        <li><a href="./404.html">Warranty</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col contact">
+      <h4>Contact Us</h4>
+      <p>Email: support@autodrive.com</p>
+      <p>Phone: +1-234-567-890</p>
+      <p>Address: 789 Auto Blvd, Motor City, USA</p>
+      <div class="social-links">
+        <a href="./404.html"> 
+            <img src="./facebook (1).webp" alt="facebook" width="40px">
+        </a>
+        <a href="./404.html">
+            <img src="./instagram (1).webp" alt="instagram" width="40px">
+        </a>
+        <a href="./404.html">
+            <img src="./twitter (1).webp" alt="twitter" width="40px">
+        </a>
+        <a href="./404.html">
+            <img src="./linkedin (1).webp" alt="linkedin" width="40px">
+        </a>
+      </div>
+    </div>
+    
+  </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 AutoDrive Motors. All Rights Reserved.</p>
+    </div>
+
+  <!-- </div>   -->
+</footer>
+
+
+
+
+
+
+  
+
+    <script src="./drive.js"></script>
+</body>
+</html>
