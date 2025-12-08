@@ -703,7 +703,7 @@ span{
 
 
 .faq-section {
-  background:  rgb(250, 250, 250);
+  background: rgb(250, 250, 250);
   padding: 4rem 1rem;
   color: #333;
 }
@@ -755,7 +755,6 @@ span{
   content: '+';
   font-size: 1.2rem;
   transition: transform 0.3s;
-  /* color:white; */
 }
 
 .faq-item.open .faq-question::after {
@@ -766,21 +765,23 @@ span{
 .faq-answer {
   max-height: 0;
   overflow: hidden;
-  background:rgb(253, 126, 80);
+  background: rgb(253, 126, 80);
   transition: max-height 0.35s ease;
 }
 
 .faq-answer p {
-  padding: 1rem 1.5rem;
+  padding: 0 1.5rem;
   margin: 0;
   font-size: 1rem;
   color: #4a5568;
   line-height: 1.5;
+  transition: padding 0.35s ease;
 }
 
-.faq-item.open .faq-answer {
-  max-height: 200px; /* you can change or make it dynamic with JS */
+.faq-item.open .faq-answer p {
+  padding: 1rem 1.5rem;
 }
+
 
 
 

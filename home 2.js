@@ -13,20 +13,27 @@ hamburger.addEventListener("click", () => {
 
 
 
-/* faq js code */
-document.querySelectorAll('.faq-question').forEach(button => {
-  button.addEventListener('click', () => {
-    const faqItem = button.parentElement;
-    const isOpen = faqItem.classList.contains('open');
+document.addEventListener('DOMContentLoaded', () => {
+  const faqItems = document.querySelectorAll('.faq-item');
 
-    // Close any open item (optional: only one open at a time)
-    document.querySelectorAll('.faq-item').forEach(item => {
-      item.classList.remove('open');
+  faqItems.forEach(item => {
+    const button = item.querySelector('.faq-question');
+    const answer = item.querySelector('.faq-answer');
+
+    button.addEventListener('click', () => {
+      const isOpen = item.classList.contains('open');
+
+      // Close all items first
+      faqItems.forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq-answer').style.maxHeight = null;
+      });
+
+      // Toggle current
+      if (!isOpen) {
+        item.classList.add('open');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+      }
     });
-
-    // Toggle current
-    if (!isOpen) {
-      faqItem.classList.add('open');
-    }
   });
 });
