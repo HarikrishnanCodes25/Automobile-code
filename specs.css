@@ -43,7 +43,7 @@ img, video, iframe {
   gap: 0.5rem;
 }
 .header .logo img {
-  height: 40px;
+  height: 60px;
   width: auto;
 }
 .header .logo button{
@@ -957,28 +957,13 @@ img, video, iframe {
 /* Base reset for footer */
 .auto-footer {
   position: relative;
-  background:rgb(152, 9, 9);
-  /* background: orangered; */
+  background: #102a43;
   color: #eee;
   padding-top: 30px; 
   font-family: sans-serif;
   overflow: hidden;
 }
 
-.auto-footer .logo{
-  display: flex;
-  flex-direction: row;
-  margin-left: 550px;
-  margin-bottom: 30px;
-}
-.auto-footer .logo button{
-  border: none;
-  background-color: rgb(152, 9, 9);
-}
-.auto-footer .logo button h2{
-  font-size: 2.5rem;
-  color: white;
-}
 
 /* Footer content */
 .footer-content {
@@ -995,14 +980,40 @@ img, video, iframe {
   flex: 1 1 200px;
   margin: 10px;
 }
+
+.about{
+   margin-top: -15px;
+}
+
+.about a{
+  display: flex;
+  flex-direction: row;
+  text-decoration: none;
+}
+
+.about a h2{
+  margin-top: 45px;
+  color: white;
+}
+
+
+.footer-col button{
+  background-color: rgb(16, 42, 67);
+  border: none;
+}
+
+.footer-col button h2{
+  color: white;
+  /* margin-top: -50px; */
+  padding-top: -50px;
+}
+
+
 .footer-col h4 {
   margin-bottom: 10px;
-  color: #f0a500;
-  /* color: #555; */
+  color:#ff6b00;
   text-shadow: 2px 2px 2px;
   font-size: 1.5rem;
-
-  /* Pulse animation */
   animation: pulse 2s infinite ease-in-out;
   transform-origin: center center;
 }
@@ -1046,7 +1057,8 @@ img, video, iframe {
   transition: color 0.3s;
 }
 .footer-col ul li a:hover {
-  color: #f0a500;
+    color:#ff6b00;
+
   text-decoration: underline;
 }
 
