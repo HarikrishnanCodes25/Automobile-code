@@ -12,6 +12,19 @@ html, body {
     overflow-x: hidden;
   width: 100%;
 }
+
+body{
+  background: linear-gradient(
+    -45deg,
+    #0b1c2d,
+    #102a43,
+    #ff6b00,
+    #0b1c2d
+  );
+}
+
+
+
 /* Make sure images / media are not overflowing */
 img, video, iframe {
   max-width: 100%;
@@ -35,7 +48,14 @@ img, video, iframe {
   justify-content:space-between;
   align-items: center;
   padding: 12px 200px 15px 70px;
-  background-color: #f0a500;
+  /* background-color: #102a43; */
+  background: linear-gradient(
+    -45deg,
+    /* #0b1c2d,
+    #102a43, */
+    #ff6b00,
+    #0b1c2d
+  );
 }
 .header .logo {
   display: flex;
@@ -52,8 +72,8 @@ img, video, iframe {
 .header .logo h2 {
   margin: 0;
   font-size: 1.8rem;
-  color:rgb(152, 9, 9);
-  background:#f0a500 ;
+  color:white;
+  background:#102a43;
 }
 /*== topbar contact's contact ==*/
 .header .contact {
@@ -80,7 +100,7 @@ img, video, iframe {
     height: 30px;
 }
 .header .contact .signin a{
-    color: rgb(152, 9, 9);
+    color: white;
     font-weight: bold;
 }
 .header .contact li a:hover {
@@ -88,8 +108,8 @@ img, video, iframe {
 }
 /* "Contact Us" button */
 .header .contact li.sign button {
-  background:rgb(152, 9, 9);
-  color:#f0a500;
+  background:white;
+  color:#102a43;
   border: none;
   padding: 8px 16px;
   font-size: 1.2rem;
@@ -106,7 +126,7 @@ img, video, iframe {
 .hamburger {
   display: none;
   font-size:2.5rem;
-  color:rgb(152, 9, 9);
+  color:white;
   background: none;
   border: none;
   cursor: pointer;
@@ -162,8 +182,14 @@ img, video, iframe {
 /*=== navbar ===*/
 .navBar {
   display: block;
-  background-color:rgb(152, 9, 9) ;
-  /* background-color: orangered; */
+  background-color:#102a43;
+  /* background: linear-gradient(
+    -45deg,
+    #0b1c2d,
+    #102a43,
+    #ff6b00,
+    #0b1c2d
+  ); */
   height: 80px;
   border-top: 1px solid white;
   padding: 10px;
@@ -219,7 +245,7 @@ img, video, iframe {
 }
 .linkRight li a:hover {
   /* color:#555; */
-  color: #f0a500;
+  color:#ff6b00;
 }
 .linkRight li.sign button {
   background: red;
@@ -263,8 +289,8 @@ img, video, iframe {
   }
   .navBar.active {
     display: block;
-    background:rgb(152, 9, 9);
-    height: 60vh;
+    background:#ff6b00;
+    height: 70vh;
   }
   .navBar .navLinks {
     padding: 1rem;
@@ -281,7 +307,7 @@ img, video, iframe {
   .linkRight li a {
     display: block;
     width: 100%;
-    color: #f0a500;
+    color: black;
     padding: 0.75rem 1rem;
     background: transparent;
   }
@@ -289,7 +315,7 @@ img, video, iframe {
   /* Allow scrolling if list is long */
   .navBar.active .linkRight {
     overflow-y: auto;
-    max-height: 80vh;
+    max-height: 100vh;
     padding-bottom: 100px; /* space for button visibility */
   }
 
@@ -336,7 +362,6 @@ img, video, iframe {
 .hero-automobile {
   position: relative;
   height: 70vh;
-  /* background: url('./hero\ bc\ img.webp') center / cover no-repeat  fixed; */
   display: flex;
   align-items: center;
   justify-content: center;
@@ -383,7 +408,7 @@ img, video, iframe {
 .hero-automobile .hero-left p {
   font-size: 1.25rem;
   margin-bottom: 1.5rem;
-  color:#555;
+  color:white;
   /* font-weight: bold; */
 }
 
@@ -399,7 +424,7 @@ img, video, iframe {
   padding-left: 1.5rem;
   position: relative;
   /* font-weight: bold; */
-  color:black;
+  color:white;
 }
 
 .hero-automobile .hero-features li::before {
@@ -558,13 +583,14 @@ img, video, iframe {
 .about-text h2 {
   font-size: 2.5rem;
   margin-bottom: 1rem;
-  color:orangered;
+  color:black;
 }
 
 .about-text p {
   font-size: 1rem;
   line-height: 1.6;
   margin-bottom: 1.2rem;
+  color: white;
 }
 
 .about-values {
@@ -575,7 +601,7 @@ img, video, iframe {
 }
 
 .value-box {
-  background: orangered;
+  background: black;
   padding: 1.5rem;
   border-radius: 8px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.05);
@@ -596,6 +622,7 @@ img, video, iframe {
   margin-bottom: 0.6rem;
   font-size: 1.25rem;
   color: white;
+  text-decoration: underline;
 }
 
 .value-box p {
@@ -679,11 +706,11 @@ img, video, iframe {
 
 .why-services-alt {
   /* padding: 4rem 2rem; */
-  background: #ffffff;
+  /* background: #ffffff; */
 }
 
 .ws-wrapper {
-  background-color: orangered;
+  /* background-color: orangered; */
   /* margin: 0 auto; */
   padding: 50px;
   width: 100vw;
@@ -696,13 +723,13 @@ img, video, iframe {
 
 .ws-header h2 {
   font-size: 2.5rem;
-  color:#555; /* a warm orangered tone */
+  color: black;
   margin-bottom: 0.5rem;
 }
 
 .ws-subtitle {
   font-size: 1.1rem;
-  color: #555;
+  color: black;
 }
 
 /* Card Grids */
@@ -803,7 +830,13 @@ img, video, iframe {
 /* ===== In The News Section ===== */
 .in-the-news {
   padding: 4rem 2rem;
-  background-color: #fafafa;
+  /* background: linear-gradient(
+    -45deg,
+    #0b1c2d,
+    #102a43,
+    #ff6b00,
+    #0b1c2d
+  ); */
   font-family: Arial, sans-serif;
 }
 
@@ -816,7 +849,7 @@ img, video, iframe {
   font-size: 2.5rem;
   margin-bottom: 2rem;
   text-align: center;
-  color: orangered;
+  color:white;
 }
 
 /* News Items List */
@@ -830,7 +863,7 @@ img, video, iframe {
   background: white;
   padding: 1.5rem;
   border-radius: 8px;
-  box-shadow: 0 4px 12px orangered;
+  box-shadow: 4px 4px 12px 10px black;
   transition: transform 0.3s, box-shadow 0.3s;
 }
 .in-the-news .container .news-item:nth-child(1),
@@ -956,12 +989,19 @@ img, video, iframe {
   margin: 0 auto;
   padding: 2rem;
   font-family: Arial, sans-serif;
+  /* background: linear-gradient(
+    -45deg,
+    #0b1c2d,
+    #102a43,
+    #ff6b00,
+    #0b1c2d
+  ); */
 }
 
 /* ===== Compare Cars / Model Comparisons ===== */
 .compare-cars {
   padding: 4rem 0;
-  background-color: #f7f7f7;
+  /* background-color: #f7f7f7; */
 }
 
 .compare-cars h2 {
@@ -971,7 +1011,7 @@ img, video, iframe {
   opacity: 0;
   animation: slide-in 0.8s ease-out forwards;
   animation-delay: 0.2s;
-  color: orangered;
+  color:white;
 }
 
 .table-wrapper {
@@ -993,6 +1033,7 @@ img, video, iframe {
   background-color: orangered;
 }
 
+
 .comparison-table th {
   background-color:black;
   font-weight: bold;
@@ -1003,6 +1044,7 @@ img, video, iframe {
   animation: slide-in 0.8s ease-out forwards;
   /* background-color: orangered; */
 }
+
 
 /* Stagger row animations */
 .comparison-table tbody tr:nth-child(1) { animation-delay: 0.4s; }
@@ -1098,7 +1140,7 @@ img, video, iframe {
 /* ===== Newsletter Signup Styles ===== */
 
 .newsletter-signup {
-  background-color: orangered;
+  /* background-color: orangered; */
   padding: 4rem 2rem;
   text-align: center;
   font-family: Arial, sans-serif;
@@ -1217,7 +1259,7 @@ img, video, iframe {
 
 /* ===== Car Care Tips Section ===== */
 .car-care-tips {
-  background-color: #f8f9fa;
+  /* background-color: #f8f9fa; */
   padding: 4rem 2rem;
   font-family: Arial, sans-serif;
   color: #333;
@@ -1241,7 +1283,7 @@ img, video, iframe {
   font-size: 1.1rem;
   text-align: center;
   margin-bottom: 2rem;
-  color: #555;
+  color: white;
   opacity: 0;
   animation: slide-in 0.8s ease-out forwards;
   animation-delay: 0.2s;
@@ -1259,6 +1301,7 @@ img, video, iframe {
   margin-bottom: 1rem;
   opacity: 0;
   animation: slide-in 0.8s ease-out forwards;
+  color: white;
 }
 
 /* Stagger animation for each tip */
@@ -1309,7 +1352,7 @@ img, video, iframe {
 
 .buying-guides-faq {
   padding: 20px 20px;
-  background-color: #f9f9f9;
+  /* background-color: #f9f9f9; */
   font-family: Arial, sans-serif;
 }
 
@@ -1321,7 +1364,7 @@ img, video, iframe {
 .buying-guides-faq h2 {
   text-align: center;
   margin-bottom: 40px;
-  color: #333;
+  color:white;
   font-size: 2.5rem;
 }
 
@@ -1337,7 +1380,7 @@ img, video, iframe {
   text-align: left;
   padding: 15px 20px;
   background-color:orangered;
-  color: #555;
+  color: black;
   border: none;
   outline: none;
   cursor: pointer;
@@ -1390,7 +1433,14 @@ img, video, iframe {
 /* Base reset for footer */
 .auto-footer {
   position: relative;
-  background:rgb(152, 9, 9);
+  background: #102a43;
+  /* background: linear-gradient(
+    -45deg,
+    #0b1c2d,
+    #102a43,
+    #ff6b00,
+    #0b1c2d
+  ); */
   /* background: orangered; */
   color: #eee;
   padding-top: 30px; 
@@ -1406,11 +1456,18 @@ img, video, iframe {
 }
 .auto-footer .logo button{
   border: none;
-  background-color: rgb(152, 9, 9);
+  background-color: #102a43;
+  /* background: linear-gradient(
+    -45deg,
+    #0b1c2d,
+    #102a43,
+    #ff6b00,
+    #0b1c2d
+  ); */
 }
 .auto-footer .logo button h2{
   font-size: 2.5rem;
-  color: white;
+  color:white;
 }
 
 /* Footer content */
@@ -1430,7 +1487,7 @@ img, video, iframe {
 }
 .footer-col h4 {
   margin-bottom: 10px;
-  color: #f0a500;
+    color:#ff6b00;
   /* color: #555; */
   text-shadow: 2px 2px 2px;
   font-size: 1.5rem;
@@ -1479,7 +1536,8 @@ img, video, iframe {
   transition: color 0.3s;
 }
 .footer-col ul li a:hover {
-  color: #f0a500;
+    color:#ff6b00;
+
   text-decoration: underline;
 }
 
